@@ -1,0 +1,15 @@
+[project]
+name = "we-feel-fine"
+requires-python = "~=3.11.0"
+version = "0.0.1"
+description = "We Feel Fine, reimagined on Snowflake"
+dependencies = [
+    "streamlit[snowflake]"
+]
+
+[tool.uv]
+constraint-dependencies = ["numba>=0.56.0"]
+exclude-newer = "7 days"
+
+[tool.uv.exclude-newer-package]
+streamlit = false

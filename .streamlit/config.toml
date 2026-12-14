@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+primaryColor = "#ff1a75"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#141414"
+textColor = "#e6e6e6"
+font = "Georgia, serif"
+headingFont = "'Caveat Brush':https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap"
+baseRadius = "small"
+redColor = "#ff1a75"

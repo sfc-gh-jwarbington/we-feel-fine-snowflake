@@ -1,0 +1,20 @@
+definition_version: 2
+entities:
+  we_feel_fine:
+    type: streamlit
+    identifier:
+      name: WE_FEEL_FINE
+      database: WE_FEEL_FINE
+      schema: CORE
+    query_warehouse: COMPUTE_WH
+    runtime_name: SYSTEM$ST_CONTAINER_RUNTIME_PY3_11
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    external_access_integrations:
+      - PYPI_ACCESS_INTEGRATION
+    main_file: streamlit_app.py
+    artifacts:
+      - streamlit_app.py
+      - movements.js
+      - pyproject.toml
+      - .streamlit/config.toml
+      - data/feelings.csv

@@ -1,0 +1,6 @@
+# Default owners for everything in the repo
+* @sfc-gh-jwarbington
+
+# Data generation and deployment config
+/sql/            @sfc-gh-jwarbington
+/snowflake.yml   @sfc-gh-jwarbington
